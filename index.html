@@ -26,10 +26,10 @@ h1{font-size:clamp(2.2rem,5vw,3.6rem);letter-spacing:-.015em;max-width:18ch}
 #home h1{max-width:none}
 h2{font-size:1.65rem;margin-bottom:1rem}
 h3{font-size:1.2rem;margin-bottom:.4rem}
-p{margin:0 0 1rem;max-width:68ch;margin-inline:auto}
+p{margin:0 0 1rem;max-width:76ch;margin-inline:auto}
 a{color:var(--navy);text-underline-offset:.2em}
 a:hover{color:var(--deep);text-decoration-thickness:2px}
-.wrap{width:min(1120px,100% - 3rem);margin-inline:auto}
+.wrap{width:min(1280px,100% - 3rem);margin-inline:auto}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 .skip{position:absolute;left:1rem;top:-5rem;background:var(--deep);color:#fff;padding:.7rem 1rem;z-index:30;border-radius:2px}
 .skip:focus{top:1rem}
@@ -85,10 +85,10 @@ nav a[aria-current="page"]{border-bottom-color:var(--navy);color:var(--deep);fon
 .figs{display:grid;grid-template-columns:1.15fr 1fr;gap:3rem;margin-top:1.5rem;align-items:start}
 figure{margin:0}
 figcaption{font-size:.92rem;color:var(--muted);margin-top:.6rem;border-top:1px solid var(--line);padding-top:.5rem}
-#q2 figure{max-width:900px;margin:1.4rem auto}
+#q2 figure{max-width:1120px;margin:1.4rem auto}
 #q2 figure .plotly-chart{border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);background:#fff}
 #q2 figure.narrow{max-width:640px}
-#q3 figure{max-width:820px;margin:1.4rem auto} figure.tableau{max-width:900px;margin:1.4rem auto} figure.tableau iframe{display:block;width:100%;height:650px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+#q3 figure{max-width:1000px;margin:1.4rem auto} figure.tableau{max-width:1120px;margin:1.4rem auto;background:#fff;padding:1rem 1rem .75rem} figure.tableau iframe{display:block;width:100%;height:650px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);background:#fff}
 #q3 figure img{display:block;width:100%;height:auto;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
 .chart{background:var(--white);border:1px solid var(--line);padding:1rem}
 .chart svg{width:100%;height:auto;display:block}
@@ -142,7 +142,7 @@ footer.site .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:
 .wall h2{background:var(--paper);display:inline-block;padding:.35rem .8rem;margin:1rem 0 1rem;font-size:1.3rem;border:1px solid var(--rule)}
 .lockers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;perspective:1400px;margin:0 0 1.5rem}
 .lk{position:relative;min-height:20rem;background:#f1f4f8;border:4px solid #14263f}
-.in{position:absolute;inset:0;padding:1.1rem;visibility:hidden;overflow:auto;color:var(--ink)}
+.in{position:static;padding:1.1rem;visibility:hidden;overflow:visible;color:var(--ink)}
 .lk.open .in{visibility:visible}
 .in h3{font-size:1.2rem}.in p{font-size:.98rem;color:var(--muted)}
 .in .tag{display:inline-block;font-weight:600;font-size:.88rem;color:var(--navy);border-left:4px solid var(--ochre);background:var(--tint);padding:.1rem .6rem;margin-bottom:.6rem}
@@ -158,6 +158,10 @@ footer.site .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:
 .door .no{display:inline-block;background:#e9eef4;color:var(--deep);font-weight:600;font-size:.88rem;padding:.15rem .55rem;border-radius:2px;margin-bottom:.5rem}
 .door .nm{display:block;font:600 1.3rem/1.2 var(--serif);max-width:80%}
 .door .hint{display:block;color:#ffffff;font-size:.92rem;margin-top:.5rem}
+.door .stickers{display:flex;flex-direction:column;align-items:flex-start;gap:.45rem}
+.door .sticker{display:inline-block;background:#faf3e3;color:var(--ink);font:600 .82rem/1.35 var(--sans);padding:.22rem .6rem;border:2px solid var(--ink);border-radius:999px;box-shadow:2px 2px 0 rgba(0,0,0,.35)}
+.door .sticker:nth-child(2){transform:rotate(-1.5deg)}
+.door .sticker:nth-child(3){transform:rotate(1deg)}
 .door::after{content:"";position:absolute;right:14px;top:46%;width:9px;height:64px;background:#c9d3df;border:1px solid #14263f}
 .door:hover{background:#355685}
 .lkctl{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.5rem}
@@ -248,12 +252,20 @@ figcaption,.tcap,.bsrc{font-family:var(--serif);font-style:italic;font-size:.95e
 
 /* Chalkboard — Critique */
 .chalkboard{background-color:#1E7040;background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1.5px),radial-gradient(rgba(255,255,255,.04) 1px,transparent 1.5px);background-size:22px 22px,34px 34px;background-position:0 0,9px 13px;border:14px solid #7A4522;outline:3px solid #4E2C15;box-shadow:8px 10px 0 rgba(0,0,0,.3),inset 0 0 70px rgba(0,0,0,.35);padding:2.1rem 2.4rem 2.4rem;color:#f4f1e6}
-.chalkboard h2{color:#fff;font-family:"Oswald",var(--sans);font-size:1.7rem;letter-spacing:.03em} .chalkboard h2.ds-census{color:#fff} .chalkboard h2.ds-econ{color:#FFC61A;border-top-color:rgba(255,198,26,.55)} .chalkboard h2.ds-lunch{color:#a8d8ff;border-top-color:rgba(168,216,255,.55)} .chalkboard h3{color:#fff;font-family:"Oswald",var(--sans);font-size:1.15rem;letter-spacing:.02em;margin:1.5rem 0 .35rem}
-.chalkboard p{color:#eef0e4;max-width:72ch}
+.chalkboard h2{color:#fff;font-family:"Oswald",var(--sans);font-size:1.7rem;letter-spacing:.03em} .chalkboard h2.ds-census{color:#FFC0CB} .chalkboard h2.ds-econ{color:#FFC61A} .chalkboard h2.ds-lunch{color:#a8d8ff} .chalkboard h3{color:#fff;font-family:"Oswald",var(--sans);font-size:1.15rem;letter-spacing:.02em;margin:1.5rem 0 .35rem}
+.chalkboard p{color:#eef0e4;max-width:80ch}
+.ds-tabs{display:flex;gap:1.6rem;justify-content:center;flex-wrap:wrap;margin-bottom:1.8rem}
+.ds-tab{background:none;border:0;border-bottom:3px solid transparent;color:#fff;font-family:"Oswald",var(--sans);font-size:1.15rem;letter-spacing:.03em;cursor:pointer;padding:.35rem .15rem}
+.ds-tab:hover{border-bottom-color:rgba(255,255,255,.55)}
+.ds-tab[aria-selected="true"]{border-bottom-color:#fff;font-weight:700}
+.ds-tab[data-panel="census"][aria-selected="true"]{border-bottom-color:#FFC0CB}
+.ds-tab[data-panel="econ"][aria-selected="true"]{border-bottom-color:#FFC61A}
+.ds-tab[data-panel="lunch"][aria-selected="true"]{border-bottom-color:#a8d8ff}
+.ds-panel{display:none}
+.ds-panel.active{display:block}
 .chalkboard ul{display:block;list-style:disc;padding-left:1.4rem;margin:.9rem 0 0;color:#eef0e4}
 .chalkboard ul li{margin-bottom:.6rem}
 
-.chalkboard h2 ~ h2{border-top:2px solid rgba(255,255,255,.45);padding-top:1.6rem;margin-top:1.6rem}
 html.calm .chalkboard,html.calm .wall,html.calm .gym,html.calm .bn,html.calm .boardwrap{background-image:none!important}
 
 /* Bulletin board — Methodology */
@@ -323,7 +335,7 @@ html.calm .boardwrap .cols>div,html.calm .boardwrap h2{transform:none!important}
 .wall::after{background:#7A4522}
 .door{transition:transform .7s cubic-bezier(.25,.7,.25,1),visibility 0s;will-change:transform;backface-visibility:hidden}
 .lk.open .door{transition:transform .7s cubic-bezier(.25,.7,.25,1),visibility 0s .7s}
-.in{overflow-y:auto;overscroll-behavior:contain;scroll-behavior:smooth;opacity:0;transition:opacity .35s ease .18s}
+.in{overflow-y:visible;overscroll-behavior:contain;scroll-behavior:smooth;opacity:0;transition:opacity .35s ease .18s}
 .lk.open .in{opacity:1}
 .in-hint{font:600 .85rem var(--sans);color:var(--muted);border-bottom:1px dashed var(--rule);padding-bottom:.45rem;margin-bottom:.7rem}
 
@@ -358,7 +370,7 @@ html.calm .boardwrap .cols>div,html.calm .boardwrap h2{transform:none!important}
 .view>.wrap>h1,.view>.wrap>.lede,.view>.wrap>.standfirst{margin-inline:auto}
 #narrative #findings>div:first-child{text-align:center}
 #narrative #findings>div:first-child>h1{margin-inline:auto}
-#narrative #findings>div:first-child>p{margin-inline:auto} #narrative .sec p{max-width:72ch} #narrative>.sec{width:min(1120px,100% - 3rem);margin-inline:auto} .contlink{text-align:center}
+#narrative #findings>div:first-child>p{margin-inline:auto} #narrative .sec p{max-width:80ch} #narrative>.sec{width:min(1280px,100% - 3rem);margin-inline:auto} .contlink{text-align:center}
 .hero>div:first-child{text-align:center}
 .hero h1{margin-inline:auto}
 .hero p{margin-inline:auto}
@@ -370,7 +382,7 @@ html.calm .boardwrap .cols>div,html.calm .boardwrap h2{transform:none!important}
 .chapter p:not(.callout){text-indent:2em}
 .callout{border:2px solid var(--ink);background:#fff6bf;box-shadow:3px 3px 0 var(--ink);padding:1rem 1.2rem;margin:1.2rem auto}
 .chapter h3{font-size:1.25rem;margin-bottom:.45rem}
-.chapter p{max-width:72ch}
+.chapter p{max-width:80ch}
 .chapter figure{max-width:560px;margin:1rem auto}
 .lkbar{background:var(--paper);border:1px solid var(--rule);padding:.9rem 1.1rem;margin-top:1rem;max-width:72ch}
 .lkbar .status{margin:0 0 .6rem}
@@ -598,7 +610,7 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
       <div>
 <h1 id="h-narrative" tabindex="-1">Analysis</h1>
         
-<nav class="jump" aria-label="On this page"><span>On this page</span><a href="#datasets">Data</a><a href="#geographic">Geographic Analysis</a><a href="#q2">Income and participation</a><a href="#q3">Indiana vs Illinois</a></nav>
+<nav class="jump" aria-label="On this page"><span>On this page</span><a href="#datasets">Data</a><a href="#geographic">Geographic Analysis</a><a href="#q2">Income and participation</a><a href="#q3">IN vs IL case study</a></nav>
       </div>
     
     
@@ -609,7 +621,7 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
     </div>
     <div class="sec" id="datasets">
       <h2 id="h-datasets" tabindex="-1">Data</h2>
-      <p>To execute the analysis, we opted to use the U.S. Census Bureau population data from 2020 to 2024, the Bureau of Economic Analysis' GDP, disposable income, and regional price level dataset, and the USDA Food and Nutrition Administration dataset on NSLP participation, meals served, cash payments, and commodity costs. The Census data illustrates differences in population size and demographic composition across states, which we further filtered to focus on children ages 5 to 19 to examine how many children live in each state and how their racial and gender demographics differ. Such patterns can provide context for understanding the need for assistance in different states, while contextualizing participation as proportions of the total statewide student population. The economic data reveals long-span economic trends and regimes from differences in growth on an intra-state basis to changes in consumer spending, income, and cost of living. The USDA NSLP dataset allows us to determine which states may need more intervention or funding for school lunches based on how efficiently they have been using their allocated funds and resources</p>
+      <p>To execute our analysis, we used the U.S. Census Bureau population data from 2020 to 2024, the Bureau of Economic Analysis' GDP, disposable income, and regional price level dataset, and the USDA Food and Nutrition Administration dataset on NSLP participation, meals served, cash payments, and commodity costs. The Census data illustrates differences in population size and demographic composition across states, which we further filtered to focus on children ages 5 to 19 to examine how many children live in each state and how their racial and gender demographics differ. Such patterns can provide context for understanding the need for assistance in different states, while contextualizing participation as proportions of the total statewide student population. The economic data reveals long-span economic trends and regimes from differences in growth on an intra-state basis to changes in consumer spending, income, and cost of living. The USDA NSLP dataset allows us to determine which states may need more intervention or funding for school lunches based on how efficiently they have been using their allocated funds and resources</p>
       <p style="text-align:center;margin-top:1.2rem"><a class="btn" href="assets/data.csv">Download cleaned dataset (CSV)</a> <a class="btn alt" href="#critique">Data critique</a></p>
       
     </div>
@@ -714,28 +726,29 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
       <div class="row"><a class="btn" href="#sources">View sources</a></div>
     <div class="wall">
       <h2>Research lockers — questions, findings, recommendations</h2>
-      <p style="background:var(--paper);display:inline-block;padding:.35rem .8rem;border:1px solid var(--rule);max-width:72ch">Follow the evidence in order. <b>Locker 1 — Research Questions:</b> one shelf per question. <b>Locker 2 — Findings:</b> one shelf per finding, empty until the evidence is read. <b>Locker 3 — Recommendations:</b> one shelf per draft recommendation. A recommendation shelf is only as strong as the finding shelf it is drawn from in Locker 2.</p>
+      <p style="background:var(--paper);display:inline-block;padding:.35rem .8rem;border:1px solid var(--rule);max-width:72ch">Follow the evidence in order. <b>Locker 1 — Research Questions:</b> one shelf per question. <b>Locker 2 — Findings:</b> one shelf per finding. <b>Locker 3 — Recommendations:</b> one shelf per recommendation. A recommendation shelf is only as strong as the finding shelf it is drawn from in Locker 2.</p>
+      <p>Based on our findings, we propose three recommendations for the USDA.</p>
       <div class="lkbar"><p class="status" id="lkprog">0 of 3 lockers opened</p><div class="lkctl"><button class="btn" type="button" id="openall">Open all lockers</button><button class="btn alt" type="button" id="closeall">Close all lockers</button></div><p class="kbnote">Keyboard: Tab to a locker door and press Enter to open it; press Enter again to close it. Escape also closes it and returns focus to the door.</p></div>
       <div class="lockers"><div class="lk tall"><div class="in" id="lk1" role="region" aria-labelledby="lkt1" tabindex="-1">
-      <p class="in-hint">Shelf 1 of 3 — scroll down inside this locker to reach shelves 2 and 3.</p>
-      <div class="shelf"><span class="stag">Shelf 1 · Question 1</span><h3 id="lkt1">Where does the money go?</h3><p>How do total and per-student allocation vary across states, and how stable are those differences over time?</p></div>
-      <div class="shelf"><span class="stag">Shelf 2 · Question 2</span><h3>What explains the gaps?</h3><p>Do the differences follow enrollment, poverty concentration, participation, state policy choices — or the categories in the dataset itself?</p></div>
-      <div class="shelf"><span class="stag">Shelf 3 · Question 3</span><h3>What should change?</h3><p>Which reporting, formula, and monitoring changes does the evidence support, and how strongly?</p></div>
-      <button class="btn alt close" type="button">Close locker 1</button></div><button class="door" type="button" aria-expanded="false" aria-controls="lk1"><span class="vent" aria-hidden="true"></span><span><span class="no">Locker 1</span><span class="nm">Research Questions</span><span class="hint">Where does the money go? — plus two more questions.</span></span></button></div><div class="lk tall"><div class="in" id="lk2" role="region" aria-labelledby="lkt2" tabindex="-1">
-      <p class="in-hint">Shelf 1 of 3 — scroll down inside this locker to reach shelves 2 and 3.</p>
-      <div class="shelf"><span class="stag">Shelf 1 · Finding 1</span><span class="badge">Evidence needed</span><h3 id="lkt2">Pattern of allocation — no finding yet</h3><p>This shelf will hold what Figures 1–3 actually show about how per-student allocation differs across states — written only after the data-quality panel has been read.</p></div>
-      <div class="shelf"><span class="stag">Shelf 2 · Finding 2</span><span class="badge">Evidence needed</span><h3>Equity and outcomes — no finding yet</h3><p>This shelf will hold whether allocation patterns track need, and how access and participation relate to outcomes — graded before anything is claimed.</p></div>
-      <div class="shelf"><span class="stag">Shelf 3 · Finding 3</span><span class="badge">Evidence needed</span><h3>Administration — no finding yet</h3><p>This shelf will hold how reporting burden and state flexibility affect how the program is delivered.</p></div>
-      <button class="btn alt close" type="button">Close locker 2</button></div><button class="door" type="button" aria-expanded="false" aria-controls="lk2"><span class="vent" aria-hidden="true"></span><span><span class="no">Locker 2</span><span class="nm">Findings</span><span class="hint">Pattern of allocation — plus two more findings, awaiting evidence.</span></span></button></div><div class="lk tall"><div class="in" id="lk3" role="region" aria-labelledby="lkt3" tabindex="-1">
-      <p class="in-hint">Shelf 1 of 4 — scroll down inside this locker to reach shelves 2, 3 and 4.</p>
-      <div class="shelf"><span class="stag">Shelf 1 · Recommendation 1</span><span class="badge">Draft — pending evidence</span><h3 id="lkt3">Clarify formulas and reporting</h3><p>Draft, pending evidence: make allocation formulas and reporting requirements easier to read and compare across states.</p></div>
-      <div class="shelf"><span class="stag">Shelf 2 · Recommendation 2</span><span class="badge">Draft — pending evidence</span><h3>Strengthen monitoring</h3><p>Draft, pending evidence: expand state-level monitoring and equity review so gaps are found early.</p></div>
-      <div class="shelf"><span class="stag">Shelf 3 · Recommendation 3</span><span class="badge">Draft — pending evidence</span><h3>Tie policy to evidence</h3><p>Draft, pending evidence: align proposed policy changes with what the graded evidence supports — nothing stronger than the shelf it is drawn from.</p></div> <div class="shelf"><span class="stag">Shelf 4 · Recommendation 4</span><span class="badge">Draft — pending evidence</span><h3>Prioritise rural states and lower barriers</h3><p>Draft, pending evidence: prioritise states in more rural areas, reduce barriers to entry, and encourage local governments to push their own food programmes.</p></div>
-      <button class="btn alt close" type="button">Close locker 3</button></div><button class="door" type="button" aria-expanded="false" aria-controls="lk3"><span class="vent" aria-hidden="true"></span><span><span class="no">Locker 3</span><span class="nm">Recommendations</span><span class="hint">Clarify formulas and reporting — plus three more draft recommendations.</span></span></button></div></div>
+      
+      <div class="shelf"><span class="stag">Shelf 1 · Question 1</span><h3 id="lkt1">Q1</h3><p>How does federal cash assistance per lunch served through the National School Lunch Program vary across U.S. states, and to what extent are these differences associated with regional economic conditions, particularly real per capita income and cost of living?</p></div>
+      <div class="shelf"><span class="stag">Shelf 2 · Question 2</span><h3>Q2</h3><p>How does a state's average personal income relate to the share of its population participating in the National School Lunch Program(NSLP)?</p></div>
+      <div class="shelf"><span class="stag">Shelf 3 · Question 3</span><h3>Q3</h3><p>How do federal cash assistance per lunch and average personal income together relate to National School Lunch Program (NSLP) participation in neighboring states with very different economic conditions, such as Indiana vs Illinois, and what does this suggest about whether the program reaches students in need?</p></div>
+      <button class="btn alt close" type="button">Close locker 1</button></div><button class="door" type="button" aria-expanded="false" aria-controls="lk1"><span class="vent" aria-hidden="true"></span><span class="stickers" aria-hidden="true"><span class="sticker">Q1 · Resource Allocation</span><span class="sticker">Q2 · Accessibility</span><span class="sticker">Q3 · Program Equity</span></span><span><span class="no">Locker 1</span><span class="nm">Research Questions</span></span></button></div><div class="lk tall"><div class="in" id="lk2" role="region" aria-labelledby="lkt2" tabindex="-1">
+      
+      <div class="shelf"><span class="stag">Shelf 1 · Finding 1</span><h3 id="lkt2">Pattern of allocation</h3><p>Southern and lower income states generally receive more assistance per lunch than the Midwest states.</p></div>
+      <div class="shelf"><span class="stag">Shelf 2 · Finding 2</span><h3>Participation and policy</h3><p>Participation is associated with both economic conditions and school meal policies.</p></div>
+      <div class="shelf"><span class="stag">Shelf 3 · Finding 3</span><h3>The Indiana case</h3><p>Indiana reinforces the negative relationship between income and participation. Despite lower income and higher proportional participation, Indiana receives less federal assistance per lunch.</p></div>
+      <button class="btn alt close" type="button">Close locker 2</button></div><button class="door" type="button" aria-expanded="false" aria-controls="lk2"><span class="vent" aria-hidden="true"></span><span class="stickers" aria-hidden="true"><span class="sticker">Pattern of allocation</span><span class="sticker">Participation and policy</span><span class="sticker">The Indiana case</span></span><span><span class="no">Locker 2</span><span class="nm">Findings</span></span></button></div><div class="lk tall"><div class="in" id="lk3" role="region" aria-labelledby="lkt3" tabindex="-1">
+      
+      <div class="shelf"><span class="stag">Shelf 1 · Recommendation 1</span><h3 id="lkt3">Evaluate Funding Allocation</h3><p>First, evaluate funding allocation using a broader range of economic and demographic indicators, rather than relying on income alone.</p></div>
+      <div class="shelf"><span class="stag">Shelf 2 · Recommendation 2</span><h3>Improve Program Accessibility</h3><p>Second, improve program accessibility by further investigating how universal and income-based meal policies relate to student participation.</p></div>
+      <div class="shelf"><span class="stag">Shelf 3 · Recommendation 3</span><h3>Strengthen Data Collection</h3><p>Finally, we recommend strengthening data collection by incorporating more detailed student-level information, including poverty, food insecurity, and meal eligibility. This would allow the USDA to better assess whether resources align with actual student needs.</p></div>
+      <button class="btn alt close" type="button">Close locker 3</button></div><button class="door" type="button" aria-expanded="false" aria-controls="lk3"><span class="vent" aria-hidden="true"></span><span class="stickers" aria-hidden="true"><span class="sticker">Evaluate Funding Allocation</span><span class="sticker">Improve Program Accessibility</span><span class="sticker">Strengthen Data Collection</span></span><span><span class="no">Locker 3</span><span class="nm">Recommendations</span></span></button></div></div>
     </div>
     <div class="sec">
-      <h2>Where this trail ends — for now</h2>
-      <p>So far, the trail is mostly questions. The findings shelves are empty until the evidence is read, and the recommendations are drafts drawn from findings that do not exist yet — which is why every recommendation shelf is marked draft — pending evidence. The next step is the same one the whole site is waiting on: load the real dataset, read the sources, and let the findings shelves fill in. The <a href="#critique">Critique</a> page is the check on that step: what the data behind this trail can and cannot say.</p>
+      <h2>The takeaway</h2>
+      <p>Ultimately, our research demonstrates that funding, participation, and economic conditions do not always align as expected. Our main takeaway is that a national program requires an understanding of local needs.</p>
     </div>
   </div>
 </section>
@@ -747,6 +760,12 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
     <p class="standfirst">Ontology, inclusions, and blind spots</p>
     
     <div class="sec chalkboard">
+      <div class="ds-tabs" role="tablist" aria-label="Choose a dataset">
+        <button type="button" class="ds-tab" id="tab-census" role="tab" aria-selected="true" aria-controls="panel-census" data-panel="census">Census Data</button>
+        <button type="button" class="ds-tab" id="tab-econ" role="tab" aria-selected="false" aria-controls="panel-econ" data-panel="econ">Economic Data</button>
+        <button type="button" class="ds-tab" id="tab-lunch" role="tab" aria-selected="false" aria-controls="panel-lunch" data-panel="lunch">Lunch Program Data</button>
+      </div>
+      <div class="ds-panel active" id="panel-census" data-panel="census" role="tabpanel" aria-labelledby="tab-census">
       <h2 class="ds-census">Census Data</h2>
       <h3>What information is included in your dataset?</h3>
       <p>My dataset uses U.S. Census Bureau data from 2020 to 2024. It includes information about the population of different states, including age, race, and gender demographics. The population is divided into age groups, racial categories, and gender categories.</p>
@@ -764,6 +783,8 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
       <p>This data doesn’t include any economic standing information about the respondents, but we’re going to look at a separate dataset to try to find and connect that information. It also doesn’t include any educational demographics or quality or standard of life information.</p>
       <h3>What is the dataset’s ontology? If your dataset were your only source, what information would be left out?</h3>
       <p>Since our initial focus of the project was to analyze the National School Lunch Programs (for children, specifically), we would be missing a lot of information if this dataset were our only source. We wouldn’t have any information related to education (level or enrollment statuses), what kids were participating in the program and the years they were doing so, a total of how many participants there are/were, any information regarding funding or defunding towards the program, or the years the program was active. We would have plenty of basic human demographic data for the people living in the states we’re evaluating, but that’s really all we would have. The sources for the census dataset have been divided into age, sex, race and ethnicity subcategories, and voting ability only, which does little to inspire questions about lunch programs for school-aged children.</p>
+      </div>
+      <div class="ds-panel" id="panel-econ" data-panel="econ" role="tabpanel" aria-labelledby="tab-econ">
       <h2 class="ds-econ">Economic Data</h2>
       <h3>What information is included in your dataset?</h3>
       <p>This dataset has a plethora of economic information for all 50 of the US states. It covers around 30 years of data from 1998 to 2025. Some of the information included is GDP, personal income, disposable income, consumer spending, employment, and regional price levels. On top of this, it has inflation-adjusted and nominal economic measures.</p>
@@ -781,6 +802,8 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
       <p>The main thing that is missing from this data set is individual-level information. Some examples of this could be household income and rates. Furthermore, there are no variables that connect to certain social demographics such as age, race, education, etc. The dataset serves as a top-down view on states.</p>
       <h3>What is the dataset’s ontology? If your dataset were your only source, what information would be left out?</h3>
       <p>The SASUMMARY_ALL dataset’s ontology organizes economic information by State, Year, and quantitative indicators (such as GDP and Per Capita Personal Income). This structure allows us to form comparisons between states, but it also reduces complex real-world economic conditions to simple statewide totals/averages. For example, California’s 2025 per capita personal income was $90,957, but this number does not reveal how income is distributed among its residents, nor does it accurately reflect the income of a typical Californian. One ideological effect of this structure is that a state with higher average income may be interpreted as greater economic prosperity of its population as a whole, even if its true economic benefits are not equally distributed. If this dataset were our only source of information, we would lack details about income inequality, poverty, and economic differences between communities in that same state. Thus, while this dataset provides important information about state economies, it does not fully represent the economic experiences of individuals and should only be referenced as contextual.</p>
+      </div>
+      <div class="ds-panel" id="panel-lunch" data-panel="lunch" role="tabpanel" aria-labelledby="tab-lunch">
       <h2 class="ds-lunch">Lunch Program Data</h2>
       <h3>What information is included in your dataset?</h3>
       <p>Our four datasets include information about the National School Lunch Program for children divided into participation, meals served, cash payments, and commodity costs. The first dataset includes the number of participants in the National School Lunch Program from 2021 to 2025 in different states. For the purpose of our project, we are only focusing on the U.S. States. Participation was calculated “based on average daily meals divided by an attendance factor of 0.927” within the span of nine months, with summer months (June-August) excluded. Similarly, in our second dataset, it displays the total number of lunches served from 2021-2025, with each state listed in alphabetical order. Our third dataset includes total cash payments for each U.S. state, including costs of snacks served under the NSLP and lunches from 2021-2025. This is calculated “based on per-meal rates, which were also adjusted annually to offset changes in food prices.” The last dataset includes commodity costs from the same years 2021-2025, which also includes “entitlement commodities, bonus commodities, and cash-in-lieu of commodities.”</p>
@@ -798,6 +821,7 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
       <p>This was explained in Q3, but we will be using additional datasets to fill in these gaps that are left out of the spreadsheet.</p>
       <h3>What is the dataset’s ontology? If your dataset were your only source, what information would be left out?</h3>
       <p>The inclusion of 2021 - 2022 summer, use of an attendance factor, addition of snack costs, exclusion of administrative costs, and food pricing adjustments show traces of data inconsistencies. Temporary changes like the SSO program show that the program may have served as a supportive measure because it is included in the National School Lunch Program report. Consistent inclusions or exclusions through the attendance factor, addition of snack costs, and exclusion of administrative costs show that certain costs and considerations have been consistently tracked and recorded when processing the data. Annual meal cost changes show that constant adjustments are made reflecting current economic conditions. The dataset excludes SSO program contributions, snack counts, and the distribution of commodity costs by commodity type. Such metrics would have provided insight into the cost variation by state for each year beyond the general summary.</p>
+      </div>
       </div>
     <div class="sec">       <h2>Ontology and ideological effects</h2>       <p>Dividing the program into "allocations," "eligible students," and "per-student values" adopts the administering agencies' own categories. That choice makes states commensurable and ranks them, while rendering invisible everything the categories exclude: children just above the eligibility line, districts that feed everyone under universal-meals policies, and the agricultural half of the program's founding purpose. A revised critique must name whose categories these are, what they flatten, and what a dataset built from different categories would make visible instead.</p>     </div>
   </div>
@@ -865,7 +889,7 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
     <p><button class="btn alt" type="button" id="expbib">Export bibliography (CSV)</button></p>
     <p><label for="srcfilter"><b>Filter the menu:</b></label> <input id="srcfilter" type="search" placeholder="Type to filter entries" style="font:inherit;padding:.45rem .6rem;border:2px solid var(--ink);border-radius:8px;min-width:min(320px,80%)"></p>
     <div class="menu">
-      <div class="mh"><span class="over">Works Cited · MLA Style</span><h2>Sources Consulted</h2><p>The Nationwide Lunch Line — an annotated bibliography, presented as the cafeteria menu. Every claim on this site is served from this list.</p></div>
+      <div class="mh"><span class="over">Works Cited · MLA Style</span><h2>Sources Consulted</h2></div>
       <h3>Official history and program data</h3>
       <div class="dish"><p class="cite">Food and Nutrition Service. “The National School Lunch Program: Background and Development.” <i>Food and Nutrition Service</i>, U.S. Department of Agriculture, <a href="https://www.fns.usda.gov/nslp/program-history">www.fns.usda.gov/nslp/program-history</a>. Accessed 6 Nov. 2026.</p><i aria-hidden="true"></i><span>Web page</span></div><p class="desc">The program’s official history; supports the 1946 and 1966 timeline records and the statutory framing in Chapter 1.</p>
       <div class="dish"><p class="cite">Food and Nutrition Service. “Child Nutrition Tables.” <i>Food and Nutrition Service</i>, U.S. Department of Agriculture, <a href="https://www.fns.usda.gov/pd/child-nutrition-tables">www.fns.usda.gov/pd/child-nutrition-tables</a>. Accessed 6 Nov. 2026.</p><i aria-hidden="true"></i><span>Data release</span></div><p class="desc">The published state-level program data from which a dataset like this project’s is built; the first place to verify any allocation figure before it enters assets/data.csv.</p>
@@ -906,7 +930,7 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
 
 </main>
 
-<footer class="site"><div class="wrap"><span>The Nationwide Lunch Line. Compiled build v145.</span><span>Draft for discussion · Compiled build v145 — audited against the course rubric</span></div></footer>
+<footer class="site"><div class="wrap"><span>The Nationwide Lunch Line. Compiled build v158.</span><span>Draft for discussion · Compiled build v158 — audited against the course rubric</span></div></footer>
 
 <script>
 (function(){
@@ -1004,6 +1028,7 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
   saveProg();
   document.getElementById('openall').addEventListener('click',function(){var vw=this.closest('.view');lks.forEach(function(l){if(!vw||l.closest('.view')===vw)setLk(l,true,false)})});
   document.getElementById('closeall').addEventListener('click',function(){var vw=this.closest('.view');lks.forEach(function(l){if(!vw||l.closest('.view')===vw)setLk(l,false,false)});saveProg();}); document.querySelectorAll('.stickies>button[data-target]').forEach(function(b){b.addEventListener('click',function(){location.hash=b.getAttribute('data-target');});});
+document.querySelectorAll('.ds-tab').forEach(function(tab){tab.addEventListener('click',function(){var target=tab.getAttribute('data-panel');document.querySelectorAll('.ds-tab').forEach(function(x){x.setAttribute('aria-selected',x===tab?'true':'false');});document.querySelectorAll('.ds-panel').forEach(function(pn){pn.classList.toggle('active',pn.getAttribute('data-panel')===target);});});});
 })();
 </script>
 <script>
