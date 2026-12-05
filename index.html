@@ -290,6 +290,25 @@ html.calm .chalkboard,html.calm .wall,html.calm .gym,html.calm .bn,html.calm .bo
 .boardwrap .cols>div:nth-child(3){transform:none}
 .boardwrap .cols>div::before{content:"";position:absolute;top:-11px;left:50%;transform:translateX(-50%);width:20px;height:20px;border-radius:50%;background:var(--navy);box-shadow:inset 2px 2px 3px rgba(255,255,255,.6),2px 3px 4px rgba(0,0,0,.4)}
 
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1rem}
+.team-note{max-width:72ch}
+.member{display:block;background:#fff;border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:1.1rem 1rem;text-align:center;text-decoration:none;color:var(--ink)}
+.member:hover,.member:focus-visible{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.member .mphoto{position:relative;display:block;width:9rem;height:9rem;margin:0 auto .8rem;border-radius:50%;overflow:hidden;border:2px solid var(--ink)}
+.member .mphoto .now,.member .mphoto .baby{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:"Oswald",var(--sans);font-size:2.6rem;font-weight:700;transition:opacity .25s}
+.member .mphoto .now{background:var(--navy);color:#fff}
+.member .mphoto .baby{background:#ffe08a;color:var(--ink);opacity:0}
+.member:hover .photo .baby,.member:focus-visible .photo .baby{opacity:1}
+.member .mphoto .babytag{position:absolute;bottom:.55rem;left:50%;transform:translateX(-50%);font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:#fff;border:1px solid var(--ink);padding:.12rem .45rem;border-radius:3px;white-space:nowrap}
+.member .mname{display:block;font-family:"Oswald",var(--sans);font-size:1.3rem;font-weight:600}
+.member .mrole{display:block;color:var(--muted);font-size:.95rem;margin-top:.25rem}
+.linkedin{margin-top:.7rem}
+.linkedin a{font-weight:600}
+@media (max-width:900px){.team{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.team{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.member .mphoto .now,.member .mphoto .baby{transition:none}}
+html.calm .member{transform:none!important}
+
 html.calm .boardwrap .cols>div,html.calm .boardwrap h2{transform:none!important}
 
 @media (prefers-reduced-motion:reduce){.bn{transition:none!important}.bn:hover{transform:none}}
@@ -527,7 +546,7 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
         <p class="tcap" id="traycap">Photograph: U.S. Department of Agriculture, Food and Nutrition Service — a Mesa Public Schools lunch (spaghetti with ground beef, garlic knot, broccoli, salad, apple, and milk), from “School Meals Trays, Many Ways.” Public domain (U.S. federal government work).</p>
       
 
-    <nav class="jump" aria-label="On this page"><span>On this page</span><a href="#questions">Questions</a><a href="#method">Methodology</a><a href="#access">Accessibility notes</a></nav>
+    <nav class="jump" aria-label="On this page"><span>On this page</span><a href="#questions">Questions</a><a href="#method">Methodology</a><a href="#team">Meet the team</a><a href="#access">Accessibility notes</a></nav>
 
     
 
@@ -550,6 +569,42 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
         <li><b>Recommend</b>Interpret findings and make evidence-backed conclusions.</li>
       </ol>
 
+    </div>
+
+    <div class="sec">
+      <h2 id="team" tabindex="-1">Meet the team</h2>
+      <div class="team">
+<a class="member" href="#bio-gabriella">
+        <span class="mphoto" aria-hidden="true"><span class="now">GA</span><span class="baby">GA<span class="babytag">Baby photo</span></span></span>
+        <span class="mname">Gabriella Aufdermaur</span>
+        <span class="mrole">Content Developer · Editor</span>
+      </a>
+<a class="member" href="#bio-carine">
+        <span class="mphoto" aria-hidden="true"><span class="now">CC</span><span class="baby">CC<span class="babytag">Baby photo</span></span></span>
+        <span class="mname">Carine Chan</span>
+        <span class="mrole">Web Designer · Content Developer · Editor</span>
+      </a>
+<a class="member" href="#bio-fiona">
+        <span class="mphoto" aria-hidden="true"><span class="now">FC</span><span class="baby">FC<span class="babytag">Baby photo</span></span></span>
+        <span class="mname">Fiona Chen</span>
+        <span class="mrole">Web Designer · Content Developer · Editor</span>
+      </a>
+<a class="member" href="#bio-hannah">
+        <span class="mphoto" aria-hidden="true"><span class="now">HH</span><span class="baby">HH<span class="babytag">Baby photo</span></span></span>
+        <span class="mname">Hannah He</span>
+        <span class="mrole">Project Manager</span>
+      </a>
+<a class="member" href="#bio-jocelyn">
+        <span class="mphoto" aria-hidden="true"><span class="now">JL</span><span class="baby">JL<span class="babytag">Baby photo</span></span></span>
+        <span class="mname">Jocelyn Lew</span>
+        <span class="mrole">Data Visualization &amp; Data Analysis</span>
+      </a>
+<a class="member" href="#bio-thomas">
+        <span class="mphoto" aria-hidden="true"><span class="now">TL</span><span class="baby">TL<span class="babytag">Baby photo</span></span></span>
+        <span class="mname">Thomas Lockhart</span>
+        <span class="mrole">Data Specialist · Data Visualization Specialist</span>
+      </a>
+      </div>
     </div>
 
     <div class="sec">
@@ -721,7 +776,6 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
     
   
     
-  </div>
 </section>
 
 <!-- RECOMMENDATIONS -->
@@ -729,18 +783,8 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
   <div class="wrap">
 <h1 id="h-recommendations" tabindex="-1">Recommendations</h1>
     
-    <div class="sec">
-      <h2 id="evidence" tabindex="-1">How evidence is graded</h2>
-      <p>The finding and recommendation shelves below are graded on this scale. A shelf marked Strong rests on more than one independent source; a shelf marked Limited is a question for further work, not a conclusion.</p>
-      <dl class="defs">
-        <dt>Strong</dt><dd>Consistent results from multiple independent, peer-reviewed or official sources.</dd>
-        <dt>Moderate</dt><dd>Credible but limited sources, or results that vary by item or period.</dd>
-        <dt>Limited</dt><dd>A single source, or indirect evidence. Presented as a question for further work.</dd>
-      </dl>
-      <div class="row"><a class="btn" href="#sources">View sources</a></div>
     <div class="wall">
-      <h2>Research lockers — one locker per research question</h2>
-      <p>Based on our findings, we propose three recommendations for the USDA.</p>
+      <h2>Based on our findings, we propose three recommendations for the USDA.</h2>
       <div class="lkbar"><p class="status" id="lkprog">0 of 3 lockers opened</p><div class="lkctl"><button class="btn" type="button" id="openall">Open all lockers</button><button class="btn alt" type="button" id="closeall">Close all lockers</button></div><p class="kbnote">Keyboard: Tab to a locker door and press Enter to open it; press Enter again to close it. Escape also closes it and returns focus to the door.</p></div>
       <div class="lockers"><div class="lk tall"><div class="in" id="lk1" role="region" aria-labelledby="lkt1" tabindex="-1">
       
@@ -860,12 +904,12 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
     <div class="sec">
       <h2>Team</h2>
       <div class="cols">
-        <div><h3>Gabriella Aufdermaur</h3><p>Hi! I’m Gabby. I’m a 4th year Statistics and Data Science major. I was a Content Developer and Editor responsible for composing, validating, and editing much of our finalized written content throughout the project. I’m pursuing research in social statistics and causal inference, and as a hobby I really enjoy baking. Fun fact: I can write backwards with my left hand!</p></div>
-        <div><h3>Fiona Chen</h3><p>Hey there! I’m Fiona Chen, a 4th year Statistic & Art History major from the beautiful Charlotte, NC. In this project, I am the web designer, content developer, and editor alongside my amazing team. With my creative and analytical background, I am aspiring to pursue higher education and a career in marketing. Fun fact, I lived in China and England growing up!</p></div>
-        <div><h3>Jocelyn Lew</h3><p>Hi! I’m Jocelyn Lew, a 3rd-year Statistics & Data Science major from Los Angeles! For this project, I am working on data visualization and data analysis with Thomas. I plan to pursue higher education in Biostatistics and hopefully participate in pediatrics research!</p></div>
-        <div><h3>Carine Chan</h3><p>Hello! I’m Carine, a 3rd-year Statistics & Data Science major. I was responsible for building out the project website and supporting wireframes as a Web Designer, Content Developer, and Editor. Originally from the Bay Area, I am passionate about investigating the intersection between policy, technology, and sustainability.</p></div>
-        <div><h3>Thomas Lockhart</h3><p>Hi, I’m Thomas Lockhart. I am currently a 4th-year student studying Statistics, Data Science, and Mathematics. My role on the team is Data Specialist & Data Visualization Specialist alongside Jocelyn. I am originally from San Diego and am planning to move to San Francisco post-grad! A fun fact about me is that I have been to 28 countries.</p></div>
-        <div><h3>Hannah He</h3><p>Hi! I’m Hannah He, a 4th-year Human Biology & Society major from Los Angeles! For this project, my role is Project Manager. I am also working as the content developer and editor alongside my wonderful team. I plan to pursue nursing post-grad and am passionate about pediatrics within the healthcare field! Fun fact, I have a dog named Croissant!</p></div>
+        <div id="bio-gabriella" tabindex="-1"><h3>Gabriella Aufdermaur</h3><p>Hi! I’m Gabby. I’m a 4th year Statistics and Data Science major. I was a Content Developer and Editor responsible for composing, validating, and editing much of our finalized written content throughout the project. I’m pursuing research in social statistics and causal inference, and as a hobby I really enjoy baking. Fun fact: I can write backwards with my left hand!</p><p class="linkedin"><a href="http://linkedin.com/in/gigi-auf" target="_blank" rel="noopener">LinkedIn</a></p></div>
+        <div id="bio-fiona" tabindex="-1"><h3>Fiona Chen</h3><p>Hey there! I’m Fiona Chen, a 4th year Statistic & Art History major from the beautiful Charlotte, NC. In this project, I am the web designer, content developer, and editor alongside my amazing team. With my creative and analytical background, I am aspiring to pursue higher education and a career in marketing. Fun fact, I lived in China and England growing up!</p></div>
+        <div id="bio-jocelyn" tabindex="-1"><h3>Jocelyn Lew</h3><p>Hi! I’m Jocelyn Lew, a 3rd-year Statistics & Data Science major from Los Angeles! For this project, I am working on data visualization and data analysis with Thomas. I plan to pursue higher education in Biostatistics and hopefully participate in pediatrics research!</p><p class="linkedin"><a href="https://www.linkedin.com/in/jocelyn-lew11/" target="_blank" rel="noopener">LinkedIn</a></p></div>
+        <div id="bio-carine" tabindex="-1"><h3>Carine Chan</h3><p>Hello! I’m Carine, a 3rd-year Statistics & Data Science major. I was responsible for building out the project website and supporting wireframes as a Web Designer, Content Developer, and Editor. Originally from the Bay Area, I am passionate about investigating the intersection between policy, technology, and sustainability.</p><p class="linkedin"><a href="http://linkedin.com/in/carinewchan" target="_blank" rel="noopener">LinkedIn</a></p></div>
+        <div id="bio-thomas" tabindex="-1"><h3>Thomas Lockhart</h3><p>Hi, I’m Thomas Lockhart. I am currently a 4th-year student studying Statistics, Data Science, and Mathematics. My role on the team is Data Specialist & Data Visualization Specialist alongside Jocelyn. I am originally from San Diego and am planning to move to San Francisco post-grad! A fun fact about me is that I have been to 28 countries.</p><p class="linkedin"><a href="https://www.linkedin.com/in/thomasmlockhart/" target="_blank" rel="noopener">LinkedIn</a></p></div>
+        <div id="bio-hannah" tabindex="-1"><h3>Hannah He</h3><p>Hi! I’m Hannah He, a 4th-year Human Biology & Society major from Los Angeles! For this project, my role is Project Manager. I am also working as the content developer and editor alongside my wonderful team. I plan to pursue nursing post-grad and am passionate about pediatrics within the healthcare field! Fun fact, I have a dog named Croissant!</p></div>
       </div>
     </div>
 
@@ -940,7 +984,7 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
 
 </main>
 
-<footer class="site"><div class="wrap"><span>The Nationwide Lunch Line. Compiled build v188.</span><span>Draft for discussion · Compiled build v188 — audited against the course rubric</span></div></footer>
+<footer class="site"><div class="wrap"><span>The Nationwide Lunch Line. Compiled build v193.</span><span>Draft for discussion · Compiled build v193 — audited against the course rubric</span></div></footer>
 
 <script>
 (function(){
