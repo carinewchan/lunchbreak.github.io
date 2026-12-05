@@ -88,7 +88,13 @@ figcaption{font-size:.92rem;color:var(--muted);margin-top:.6rem;border-top:1px s
 #q2 figure{max-width:1120px;margin:1.4rem auto}
 #q2 figure .plotly-chart{border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);background:#fff}
 #q2 figure.narrow{max-width:640px}
-#q3 figure{max-width:1000px;margin:1.4rem auto} figure.tableau{max-width:1120px;margin:1.4rem auto;background:#fff;padding:1rem 1rem .75rem} figure.tableau iframe{display:block;width:100%;height:669px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);background:#fff}
+#q2 .sidebyside{display:flex;gap:1.5rem;align-items:flex-start;max-width:1120px;margin:1.4rem auto}
+#q2 .sidebyside figure{flex:1.15;max-width:none;margin:0}
+#q2 .sidebyside figure.narrow{max-width:none}
+#q2 .sidebyside .side-text{flex:1}
+#q2 .sidebyside .side-text h3{margin-top:0}
+@media (max-width:900px){#q2 .sidebyside{flex-direction:column}}
+#q3 figure{max-width:1000px;margin:1.4rem auto} figure.tableau{max-width:1120px;margin:1.4rem auto;background:#fff;padding:1rem 1rem .75rem} figure.tableau iframe{display:block;width:100%;height:707px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);background:#fff}
 #q3 figure img{display:block;width:100%;height:auto;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
 .chart{background:var(--white);border:1px solid var(--line);padding:1rem}
 .chart svg{width:100%;height:auto;display:block}
@@ -671,12 +677,16 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
       <h3>Analysis</h3>
       <p>Among the 42 income-based states, the correlation was r = −0.42 with a p-value of 0.006 (0.006 &lt; 0.05). This indicates a moderate, statistically significant negative relationship – a noticeable correlation for higher-income states to have lower participation. The downward trend of the blue states shows that states with higher per capita income tend to have lower NSLP participation. However, it would be wrong to conclude that higher-income states depend less on school lunch programs, because cost of living varies widely between states. For example, Nebraska and Hawaii had nearly identical per capita incomes in 2025 ($76,055 and $76,966). But prices in Hawaii were about 10% above the national average, while prices in Nebraska were about 10% below it. After adjusting for these differences, the average Nebraskan's income stretched about 25% further than the average Hawaii's ($65,297 vs. $52,272). If income alone determines need, Hawaii should have higher participation. Instead, the opposite is true: Nebraska had one of the highest participation rates in the country (0.68), while Hawaii had one of the lowest (0.43). This shows that income, even adjusted for cost of living, cannot fully explain participation levels, and other factors also may shape how many students take part.</p>
       <p>However, states may differ significantly even within the same geographic area due to localized factors like cost of living, food expenses, and state-level meal policies. To look closer at these differences, the chart below breaks down FY 2025 National School Lunch Program (NSLP) participation rates by individual state, grouped within their respective Bureau of Economic Analysis (BEA) regions. By comparing neighboring states alongside each region's average and the national benchmark (dashed line), we can better examine how regional context and shared geographic factors drive student participation beyond what each state's per capita personal income alone would predict.</p>
+      <div class="sidebyside">
       <figure class="narrow">
         <div class="plotly-chart" id="q2-region-plotly" role="img" aria-label="Interactive bar chart of NSLP participation by state, grouped by BEA region, FY 2025. Hover a bar to see the state and its participation."></div>
         <figcaption><b>NSLP participation by state, grouped by BEA region, FY 2025.</b> Orange bars are universal free meal states; blue bars are income-based states. The vertical line is the U.S. average of 0.56. Hover a bar to see its state and participation; drag to zoom, double-click to reset.</figcaption>
       </figure>
+      <div class="side-text">
       <h3>Analysis</h3>
       <p>Universal free meals have higher participation. The 8 universal-meal states average about 0.61. The 42 income-based states average about 0.54 (simple means, not weighted by population). Within each region, every orange bar is at or near the top of its region: New Mexico (Southwest), California (Far West), and Colorado (Rocky Mountain). In New England, Vermont, Massachusetts and Maine are the top three. Minnesota and Michigan are both #2 in their regions. Comparing states within the same BEA region roughly controls for shared regional factors, such as rurality, cost of living, and local attitudes toward public programs, so differences between universal-meal and income-based states within a region are less likely to reflect geography alone. But universal meals isn't the only route to high participation. The Southeast has no universal-meal states, yet nine of its 12 states are above the U.S. average. Kentucky, Louisiana, West Virginia and Alabama score as high as Massachusetts. These are lower-income states where many children qualify for free or reduced-price meals. Many of their schools also use the Community Eligibility Provision, which gives free meals schoolwide, so it works like universal meals at the school level. The low regions (Rocky Mountain, Far West, Alaska, Idaho, New Hampshire) may reflect things the chart doesn't measure. Examples include rural or very small schools that don't participate in the NSLP, and higher homeschool and private-school states.</p>
+      </div>
+      </div>
     </div>
     <div class="sec" id="q3">
       <h2 id="h-q3" tabindex="-1">How do federal cash assistance per lunch and average personal income together relate to National School Lunch Program (NSLP) participation in neighboring states with very different economic conditions, such as Indiana vs Illinois, and what does this suggest about whether the program reaches students in need?</h2>
@@ -924,7 +934,7 @@ header.site nav a[aria-current="page"]{background:var(--navy);border-color:var(-
 
 </main>
 
-<footer class="site"><div class="wrap"><span>The Nationwide Lunch Line. Compiled build v177.</span><span>Draft for discussion · Compiled build v177 — audited against the course rubric</span></div></footer>
+<footer class="site"><div class="wrap"><span>The Nationwide Lunch Line. Compiled build v179.</span><span>Draft for discussion · Compiled build v179 — audited against the course rubric</span></div></footer>
 
 <script>
 (function(){
